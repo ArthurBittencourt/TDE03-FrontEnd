@@ -1,5 +1,8 @@
 * {
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 16px;
 }
 
 body {
@@ -37,7 +40,7 @@ body {
 }
 
 p {
-    display: flex;
+
     color: white;
     flex-direction: row;
     margin: 5px;
@@ -47,12 +50,20 @@ h1,
 h2 {
     color: white;
     margin: 3px;
+    font-size: 25px;
+    font-weight: bold;
 }
 
 i {
     font-size: 50px;
     flex-direction: row;
     color: white;
+}
+
+hr {
+    margin: 0 auto;
+    width: 80%;
+
 }
 
 #name {
@@ -78,11 +89,19 @@ i {
     margin-bottom: 20px;
 }
 
-#skills {
-    width: 100%;
+#tabela-educacao {
+    font-size: large;
+    padding: 3vh;
+    display: flex;
+    justify-content: space-between;
 }
 
-#skills h2 {
+#skills {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+h2 {
     text-align: center;
 }
 
@@ -128,6 +147,15 @@ i {
     animation: animacao-banco 2s ease;
 }
 
+.progresso-javascript {
+    height: 100%;
+    width: 20%;
+    border-radius: 10px;
+    background: white;
+
+    animation: animacao-javascript 2s ease;
+}
+
 .nivel {
     display: flex;
     justify-content: space-between;
@@ -153,6 +181,16 @@ i {
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+#projeto-acisatt {
+    display: block !important;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+#projeto-acisatt a{
+    color: aqua;
 }
 
 @keyframes animacao-ingles {
@@ -185,5 +223,16 @@ i {
 
     to {
         width: 45%;
+    }
+}
+
+@keyframes animacao-javascript {
+
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: 20%;
     }
 }
